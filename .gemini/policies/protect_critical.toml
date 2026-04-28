@@ -1,0 +1,6 @@
+[[rule]]
+toolName = ["write_file", "replace"]
+argsPattern = '"file_path":"[^"]*\.env"'
+decision = "deny"
+priority = 999
+denyMessage = "SECURITY: .env files cannot be modified by AI"
